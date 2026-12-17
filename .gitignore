@@ -1,0 +1,38 @@
+### IntelliJ IDEA ###
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+### Mac OS ###
+.DS_Store
+
+### 本项目 - IDE 配置与依赖源码包 ###
+.idea/
+*.iml
+*.class
+# 驱动 zip 压缩包不上传；解压目录里只保留驱动 jar，其余源码/docs/demo 全部排除
+lib/*.zip
+lib/mysql-connector-java-8.0.11/*
+!lib/mysql-connector-java-8.0.11/mysql-connector-java-8.0.11.jar
